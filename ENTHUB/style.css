@@ -1,0 +1,1163 @@
+* {
+	box-sizing: border-box;
+}
+
+body {
+	height: 100%;
+	padding-top: 117px;
+	background-color: #F3F2EE;
+}
+
+/* Styling for the Top Bar of the Page */
+
+.top_bar {
+	display: flex;
+	margin-bottom: 5px;
+	padding-bottom: 1rem;
+	border-bottom: 3px solid black;
+	border-radius: 0 0 5px 5px;
+	background-color: #012F1F;
+	transition: 0.3s ease;
+}
+
+.top_bar > .mt-3 {
+	flex-wrap: wrap;
+	transition: 0.3s ease;
+}
+
+.top_bar button {
+	font-size: 1.25rem;
+	font-family: 'Montserrat', sans-serif;
+}
+
+/* Styling the Dropdown Menu */
+
+#top_bar_dropdown {
+	height: 65px;
+}
+
+#top_bar_dropdown > button {
+	margin-left: 5px;
+	border-color: #203B2D;
+	background-color: #203B2D;
+}
+
+#top_bar_dropdown > button:hover {
+	border-color: white;
+	background-color: rgba(96, 138, 88, 0.8);
+}
+
+#top_bar_dropdown > .dropdown-menu {
+	padding-right: 15px;
+}
+
+#top_bar_dropdown > .dropdown-menu > li {
+	padding-bottom: 5px;
+	font-size: 1.1rem;
+	font-family: 'Montserrat', sans-serif;
+}
+
+#top_bar_dropdown > .dropdown-menu > li:hover {
+	font-size: 1.2rem;
+}
+
+/*.....................................*/
+
+/* Styling the Logo and Text */
+
+#logo_and_top_text {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+}
+
+#logo_and_top_text > #logo {
+  	height: 85px;
+  	width: 85px;
+  	border-radius: 5%;
+  	transition: 0.3s ease;
+}
+
+#logo_and_top_text > #top_text {
+	margin-top: 0.5rem;
+	padding-left: 9px;
+	color: #fefefc;
+	text-shadow: 1px 2px #969995;
+	font-family: 'Montserrat', sans-serif;
+}
+
+/*.....................................*/
+
+/* Styling the Back Button */
+
+.back_btn {
+	margin-right: 15px;
+	color: white;
+	border: dotted #494949 1px;
+	background-color: #6B6B6B;
+}
+
+.back_btn:hover {
+	color: lightblue;
+	border-color: lightblue;
+	background-color: #494949;
+}
+
+.back_btn.disabled {
+	border-style: dotted;
+	opacity: 60%;
+	color: lightgrey;
+	background-color: #B9B9B9;
+}
+/*.....................................*/
+
+/* Top Bar Responsive Styling */
+@media (max-width: 737px) {
+	body{
+		padding-top: 171px;
+	}
+	
+	.top_bar:not(.shrink) > .mt-3 {
+		justify-content: center;
+	}
+	
+	.top_bar:not(.shrink) #top_bar_dropdown {
+		margin-top: 0;
+	}
+	
+	.top_bar:not(.shrink) #logo_and_top_text {
+		order: -1;
+		margin-bottom: 10px;
+	}
+	
+	.top_bar:not(.shrink) .back_btn, .top_bar:not(.shrink) #logo_and_top_text {
+		margin-left: 15px;
+	}
+}
+
+@media (max-width: 619px) {
+
+	body {
+		padding-top: 202px;
+	}
+}
+
+.top_bar.shrink {
+	padding-bottom: 0;
+	transition: 0.3s ease;
+}
+
+.top_bar.shrink > .mt-3 {
+	margin-top: 0 !important;
+	transition: 0.3s ease;
+}
+.top_bar.shrink #logo_and_top_text > #logo {
+	height: 50px;
+	width: 50px;
+	transition: 0.3s ease;
+}
+
+@media(max-width: 700px){
+
+	.top_bar.shrink > .mt-3 {
+		justify-content: center;
+	}
+	
+	.top_bar.shrink #top_bar_dropdown {
+		margin-top: 10px;
+		margin-bottom: 0px;
+	}
+	
+	.top_bar.shrink #logo_and_top_text {
+		order: -1;
+		margin-bottom: 0px;
+	}
+	.top_bar.shrink .back_btn {
+		margin-bottom: 10px;
+	}
+	.top_bar.shrink .back_btn, .top_bar.shrink #logo_and_top_text {
+		margin-left: 15px;
+	}
+}
+
+@media(max-width: 532px) {
+
+	.top_bar.shrink #top_bar_dropdown {
+		margin-bottom: 10px;
+	}
+	.top_bar.shrink .back_btn {
+		margin-bottom: 0;
+	}
+}
+
+
+/*.....................................*/
+/*.....................................*/
+
+/* Styling the Welcome Page */
+
+.page {
+	display: flex;
+	height: 100%;
+	border-width: 2px;
+}
+
+#welcome_page {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	padding: 2px;
+}
+
+/* Styling the Page Info Text */
+
+.page_text {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	width: 100%;
+	background-repeat: no-repeat;
+  	background-size: cover;
+  	background-color: rgba(255,255,255,0.2);
+  	background-blend-mode: lighten;
+}
+
+#welcome_page > .page_text {
+	background-image: url("images/hospital_stock1.jpg");
+	border-radius: 15px;
+}
+
+.intro_msg {
+    flex-direction: column;
+    color: white;
+    background-color: rgba(183, 63, 79, 0.95);
+}
+
+.intro_msg > h1 {
+	text-shadow: 1px 2px #969995;
+	font-family: 'Montserrat', sans-serif;
+}
+
+/*.....................................*/
+
+/* Styling the Info Boxes */
+
+.info_boxes {
+	display: flex;
+	flex-direction: row;
+	justify-content: center;
+	margin: 25px 0;
+}
+
+.info_box {
+	margin: 0 10px;
+	border-radius: 3px;
+	background-color: rgba(116, 8, 22, 0.9);
+  	box-shadow: -10px -10px 1px rgba(66, 10, 10, 0.9);
+}
+
+.box_header {
+	text-align: center;
+	font-family: 'Montserrat', sans-serif;
+}
+
+.box_header h3 {
+  	color: white;
+  	margin: 10px 0px;
+}
+
+.info_box > hr {
+	margin-bottom: 10px;
+	opacity: 70%;
+	border-style: solid;
+	color: white;
+}
+
+.box_text  p {
+	color: lightgrey;
+	
+	
+}
+
+.highlight_text {
+	color: white;
+	font-weight: bold;
+}
+
+/*.....................................*/
+
+/* Welcome Page Text Responsive Styling */
+
+@media (max-width: 992px) {
+	.info_boxes {
+		flex-direction: column;
+		align-items: left;
+		margin-bottom: 5px;
+	}
+	
+	.info_box {
+		width: 100%;
+		margin-bottom: 20px;
+	}
+	
+	.box_header {
+		text-align: left;
+	}
+}
+
+/*.....................................*/
+
+/* Styling the Welcome Page Form */
+
+.welcome_page_contents {
+	display: flex;
+	justify-content: center;
+	width: 100%;
+	margin: 10px 0;
+	border-radius: 10px;
+	background-color: lightgrey;;
+}
+
+.welcome_form_container {
+	flex-direction: column;
+	margin: 1rem 1rem !important;
+	border: 2px solid black;
+	border-radius: 10px;
+	
+}
+
+#welcome_prompt {
+  	text-align: center;
+  	color: white;
+  	background-color: #203B2D;
+  	font-family: 'Montserrat', sans-serif;
+}
+
+.form_container {
+	padding: 0;
+}
+
+#personal_details_form {
+	display: flex;
+  	flex-direction: column;
+  	padding: 10px;
+  	color: white;
+  	font-size: calc(1rem + .9vw);
+  	border-style: solid;
+  	border-width: 2.5px;
+  	border-bottom-left-radius: 10px;
+  	border-bottom-right-radius: 10px;
+  	border-color: white;
+  	background-color: rgba(96, 138, 88, 0.8);
+  	font-family: 'Montserrat', sans-serif;
+}
+
+#personal_details_form > input[type = text], #personal_details_form > input[type = email] {
+	height: 30px;
+	margin-bottom: 10px;
+	font-size: calc(1rem + .7vw);
+	color: lightgrey;
+	font-family: 'Montserrat', sans-serif;
+	border: none;
+	border-bottom: 2px solid white;
+	background-color: rgba(96, 138, 88, 0.01);
+}
+
+#personal_details_form > input[type = text]:focus, #personal_details_form > input[type = email]:focus {
+	background-color: rgba(96, 138, 88);
+  	border: none;
+}
+
+#personal_details_submit {
+	width: 100%;
+	margin: 0 5px;
+	padding: 10px 0;
+  	color: white;
+  	border: none;
+  	border-radius: 20px;
+  	background-color: #203B2D;
+  	transition: background-color 0.2s ease;
+}
+
+#personal_details_submit:hover {
+	background-color: #15261d;
+}
+
+/*.....................................*/
+
+/* Welcome Page Form Responsive Styling */
+
+@media (max-width: 992px) {
+	#welcome_prompt {
+		text-align: left;
+	}
+}
+/*.....................................*/
+/*.....................................*/
+
+/* Styling the Consultant Category Page */
+
+#consultant_category_page {
+	display: none;
+	flex-direction: column;
+	align-items: center;
+	padding: 2px;
+}
+
+
+/* Styling the Info Box */
+
+.cc_box_container {
+	display: flex;
+	justify-content: center;
+	margin-top: 5px;
+	margin-bottom: 10px;
+	border: 2px solid black;
+	border-radius: 10px;
+	background: url("images/hospital_stock2.jpg");
+	background-repeat: no-repeat;
+  	background-size: cover;
+  	background-color: rgba(255,255,255,0.2);
+  	background-blend-mode: lighten;
+}
+#consultant_category_box {
+	margin-top: 15px;
+	margin-bottom: 5px;
+	text-align: center;
+}
+
+#consultant_category_box > .box-header {
+	padding-top: 10px;
+	color: white;
+	font-family: 'Montserrat', sans-serif;
+}
+
+/*.....................................*/
+
+/* Styling the Top Tabs */
+
+#consultant_category_tabs {
+	flex-wrap: wrap;
+	padding: 0 5px;
+}
+
+.tab {
+	padding: 10px 15px;
+	border-bottom-left-radius: 0;
+	border-bottom-right-radius: 0;
+	border-color: black;
+	background-color: rgba(116, 8, 22, 0.9);
+	font-family: 'Montserrat', sans-serif;
+}
+
+.tab:hover {
+	background-color: rgba(183, 63, 79, 0.95);
+}
+
+.tab.selected {
+	background-color: rgba(66, 10, 10, 0.9);
+}
+
+.tab.completed{
+  	background-color: #009A68;
+}
+  	
+/*.....................................*/
+/* Styling the Tab Content */
+
+.tab_content_container {
+	padding: 0 0.3rem !important;
+}
+.tab_content {
+	display: none;
+	flex-direction: column;
+	border: 2px solid black;
+	border-top: none;
+	border-bottom-left-radius: 5px;
+  	border-bottom-right-radius: 5px;
+  	background-repeat: no-repeat;
+  	background-size: cover;
+  	background-blend-mode: lighten;
+  	background-color: rgba(255,255,255,0.2);
+}
+
+.tab_content > hr {
+	width: 100%;
+	height: 3px;
+	margin: 0;
+}
+
+.tab_content_and_button {
+  	display: flex;
+  	justify-content: space-between;
+  	align-items: center;
+  	background-color: rgba(255,255,255,0.8);
+}
+  	
+.tab_content_and_button > h3 {	
+  	margin: 15px 0;
+  	font-size: calc(1.5rem + .8vw);
+  	color: #7A7A7A;
+  	text-shadow: 1px 1px #292929;
+  	font-family: 'Montserrat', sans-serif;
+}
+
+/* Styling the Tab Content Buttons */
+
+.buttons_container {
+  	display: flex;
+  	justify-content: flex-end;
+  	gap: 10px;
+  	font-family: 'Montserrat', sans-serif;
+}
+
+.tab_content_and_button > .buttons_container {
+	margin-left: 15px;
+}
+
+.buttons_container .btn-success {
+	width: 100%;
+	transition: background-color 0.2s ease;
+  	background-color:#3d7a60;
+}
+
+.buttons_container .btn-success:hover {
+	background-color: #009a68;
+}
+
+.submit_button_container {
+	display: flex;
+}
+
+.submit_button_container > .btn-success {
+	padding: 10px 30px;
+	margin: 5px 0;
+	font-size: 1.2rem;
+}
+
+.submit_button_container > .btn-success:disabled {
+	opacity: 0.5;
+  	cursor: no-drop; 
+}
+  
+.clear_button_container{
+  	display: flex;
+}	
+
+.clear_button_container > .btn-warning {
+  	width: 100%;
+  	margin: 5px 0;
+  	padding: 0px 30px;
+  	font-size: 1.2rem;
+  	color: white;
+  	background-color: #e07f3e;
+}
+
+.clear_button_container > .btn-warning:hover {
+	background-color: #ff9954;
+}
+
+/*.....................................*/
+/*.....................................*/
+
+/* Styling the Schedule Tab Content */
+
+#schedule {
+  	display: flex;
+  	align-items: center;
+  	background-image: url("images/garden_stock.jpg");
+  	
+}
+
+/* Styling the flatpickr window */
+
+#calendar {
+	display: none;
+}
+
+.flatpickr-calendar {
+	width: 90% !important;
+	max-width: none !important; 
+	padding-bottom: 20px !important;
+    margin: 2rem 0;
+	border: 2px solid black !important;
+	border-radius: 10px !important;	
+	background-color: rgba(255,255,255,0.9) !important;
+	font-size: 1.2rem;
+	font-family: 'Montserrat', sans-serif;
+}
+
+.flatpickr-months {
+	height: auto;
+	margin-bottom: 10px;
+	font-size: 1.2rem;
+}
+
+.flatpickr-months .flatpickr-month {
+	height: 2.5rem !important;
+}
+
+.flatpickr-innerContainer {
+	width: 100%;
+	justify-content: center;
+	font-size: 1.05rem;
+}
+
+.flatpickr-rContainer {
+  width: 100% !important;
+}
+
+.flatpickr-days {
+	flex-direction: column;
+	flex-grow: 1;
+	width: 100% !important;
+	gap: 6px;
+}
+
+.dayContainer {
+  flex: 1 1 auto !important;
+  width: 100% !important;
+  max-width: none !important;
+
+}
+
+.flatpickr-day {
+  flex: 1 0 calc((100% - (7px * 6)) / 7);
+  max-width: none !important;
+  height: 40px !important;
+  line-height: 25px !important;
+  padding: 8px 0;
+  margin: 0 0  5px !important;
+}
+
+.flatpickr-day.flatpickr-disabled {
+	color: rgba(57, 57, 57, 0.4) !important;
+}
+
+/*.....................................*/
+
+/* Styling the Location Tab Content */
+
+#location {
+	align-items: center;
+}
+
+.address_container {
+  	display: flex;
+  	flex-direction: row;
+  	align-items: flex-end;
+  	margin: 2px 0 10px;
+  	padding-bottom: 15px;
+  	background-color: white;
+}
+
+.address_container > .form-group {
+  	width: 100%;
+  	margin-right: 10px;	
+}
+
+.address_container label {
+	font-size: 1.5rem;
+	font-family: 'Montserrat', sans-serif;
+}
+
+.address_container > button {
+  	height: 100%;
+  	width: 10rem;
+}
+  	
+#map {
+	width: 98%;
+	margin-bottom: 10px;
+  	height: 40rem;
+  	border: solid 2px black;
+  	border-radius: 15px;
+  		
+}
+
+/*.....................................*/
+
+/* Styling the Fees Tab Content */
+
+#fees {
+	background-image: url("images/hospital_hallway1.jpg");
+}
+
+/* Displaying Price Styling */
+
+#display_price {
+	display: flex;
+  	justify-content: space-between;
+  	margin: 45px 15px;
+  	border: 2px dotted black;
+  	border-radius: 25px;
+}
+
+#display_price h4 {
+	margin-top: 5px;
+	margin-bottom: 0px;
+	padding: 0 30px;
+	font-family: 'Montserrat', sans-serif;
+}
+
+#display_price p {
+	margin: 0px 15px;
+	font-size: calc(1.6rem + .6vw);
+	font-weight: 400;
+	font-family: 'Montserrat', sans-serif;
+}
+
+#display_price p.held_down {
+	color: blue;
+}
+
+#display_min_price, #display_max_price {
+	display: flex;
+	flex-direction: column;
+	text-align: center;
+}
+
+/*.....................................*/
+
+/* Styling the Price Slider */
+
+#price_slider {
+  	position: relative;
+  	height: auto;
+  	margin: 60px 20px;
+  	padding-bottom: 70px;
+  	border: 2px solid black;
+  	border-radius: 15px;	
+  	background-color: rgba(255,255,255,0.8);
+}
+
+#price_slider input[type = "range"]{
+	-webkit-appearance: none;
+  	position: absolute;
+  	width: 95%;
+  	height: 2px;
+  	margin: auto;
+  	margin-left: 2.5%;
+  	margin-bottom: 10px;
+  	pointer-events: none;
+  	background: grey;
+}
+
+#price_slider input[type = "range"]::-webkit-slider-thumb {
+  	-webkit-appearance: none;
+  	position: relative;
+  	width: 35px;
+  	height: 35px;
+  	z-index: 1;
+  	border-radius: 50%;
+  	cursor: pointer;
+  	pointer-events: all;	
+  	background: #333;
+}
+
+#price_slider input[type = "range"].held_down::-webkit-slider-thumb {
+	height: 40px;
+  	width: 40px;
+  	background: blue;
+}
+
+/*.....................................*/
+/*.....................................*/
+
+/* Styling the Reviews Tab Content */
+
+#reviews {
+	align-items: center;
+	background-image: url("images/hospital_building.jpg")
+}
+
+#stars {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-evenly;
+	width: 80%;
+	margin: 60px 0;
+	border: 2px solid black;
+	border-radius: 25px;
+	background-color: rgba(255,255,255,0.8);
+}
+
+#stars > input[type = "radio"] {
+	display: none;
+}
+  	
+#stars > label {
+	cursor: pointer;
+  	font-size: 5rem;
+  	color: grey;
+}
+
+#stars > .star_label.highlighted, #stars > .star_label.clicked {
+	color: gold;
+}
+
+/*.....................................*/
+
+/* Styling the Specialities Tab Content */
+
+#inner_tabs {
+	flex-wrap: wrap;
+	margin-top: 5px;
+	padding: 0 7.55%;
+}
+
+#specialities .tab_content {
+	margin: 0 7.55% 1rem;
+}
+
+#affected_part_name {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	height: 6vh;
+	font-size: calc(1.3rem + .6vw); 
+}
+
+/* Styling the Clickable Faces */
+
+.face {
+	position: relative;
+	display: flex;
+	justify-content: center;
+	margin-top: 15px;
+}
+
+.face > img {
+	display: flex;
+}
+
+.face_map {
+	width: 100%;
+	height: auto;
+	z-index: 0;
+	pointer-events: none;
+}
+
+.click_part {
+	position: absolute;
+	top: 40%;
+	width: 5%;
+	z-index: 1;
+}
+
+.click_img {
+	height: 100%;
+	width: 100%;
+	cursor: pointer;
+	border-radius: 20%;
+}
+	
+.click_img.selected {
+	filter: grayscale(50%) ;
+	filter: sepia(50%);
+	transform: scale(1.2);
+}
+
+/* Styling the Mans Face */
+
+#man_face > #ear1 {
+	top: 35%;
+	left: 34.75%;
+	height: 20%;
+}
+
+#man_face > #ear2 {
+	top: 36%;
+	right: 31.9%;
+	height: 17.3%;
+	width: 4%;
+}
+
+#man_face > #nose {
+	top: 37.9%;
+	left: 48%;
+	height: 13.5%;
+	width: 8%;
+}
+
+#man_face > #throat {
+	top: 72.75%;
+	left: 41%;
+	height: 13%;
+	width: 20.75%;
+}
+
+/*.....................................*/
+
+/* Styling the Kids Face */
+
+#kid_face > #k_ear1 {
+	top: 45%;
+	left: 37%;
+	height: 20%;
+	width: 9%;
+}
+	
+#kid_face > #k_ear2 {
+	top: 43%;
+	right: 20.5%;
+    height: 20%;
+    width: 7%;
+}
+	
+#kid_face > #k_nose {
+	top: 40.5%;
+	left: 53.6%;
+	height: 16.9%;
+    width: 8.7%;
+}
+	
+#kid_face > #k_throat {
+	top: 78%;
+	left: 49.5%;
+	height: 12.2%;
+    width: 21.9%;
+}
+
+/*.....................................*/
+
+/*.....................................*/
+
+/* Styling the Other Tab */
+
+.tab_content > #other {
+	flex-direction: row;
+	justify-content: center;
+	gap: 2.5%;
+}
+
+.other_info {
+	position: relative;
+	width: 45vw;
+	margin: 3% 2%;
+    padding: 3% 4%;
+	border: 2px dotted black;
+	border-radius: 15px;
+	background-color: white;
+}
+
+.other_images{
+	width: 100%;
+	transition: 0.5s ease;
+	backface-visibility: hidden;
+	position: relative;
+	border: 2px solid black;
+	border-radius: 15%;
+}
+
+.other_info:hover .other_images{
+	opacity: 0.5;
+}
+
+.other_img_text {
+	opacity:0;
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transition: 0.5s ease;
+	transform: translate(-50%, -50%);
+	text-align: center;
+	font-size: calc(2.5vw);
+	font-family: 'Montserrat', sans-serif;
+	padding: 5px 10px;
+	border-radius: 5%;
+	color: white;
+	background-color: darkred;
+}
+
+.other_info:hover .other_img_text{
+	opacity: 1;
+}
+
+.other_img_text.selected {
+	background-color: #009A68;
+}
+
+/*.....................................*/
+/*.....................................*/
+
+/* Specialities Responsive Styling */
+
+@media (max-width: 685px) {
+	#specialities > .tab_content_and_button {
+		align-items: center;
+	}
+}
+
+/*.....................................*/
+
+/* Styling the Get Result Buttons */
+
+#result_buttons_container {
+	width: 100%;
+	border: 2px solid black;
+	border-radius: 15px;
+	background-color: white;
+}
+
+#get_results_container {
+  	display: flex;
+  	justify-content: center;
+  	width: 100%;
+}
+
+#get_results_button {
+	margin: 15px 0;
+	padding: 15px 0;
+	font-size: 1.7rem;
+}
+
+#result_buttons_container > .clear_button_container {
+	width: 40%;
+}
+
+#result_buttons_container > .clear_button_container > .btn-warning {
+	margin: 15px 0;
+	font-size: 1.7rem;
+}
+
+/*.....................................*/
+/*.....................................*/
+
+/* Styling the Results Page */
+
+#results_page {
+	display: none;
+	height: fit-content;
+	background-color: white;
+}
+
+#results {
+	display: flex;
+	flex-direction: column;
+	width: 100%;
+}
+
+.results_content_and_button {
+	margin-bottom: 10px !important;
+	border: 2px dotted black;
+	border-radius: 20px;
+	font-family: 'Montserrat', sans-serif;
+}
+
+.mt-3{
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 0;
+	margin: 0
+}
+
+.mt-3 > h3 {
+	padding: 15px;
+	margin: 0;
+}
+
+.dropdown {
+	display: flex;
+  	margin: 10px 0px;
+  	padding: 0px 10px;
+}
+
+.results_content_and_button > .dropdown > button {
+	padding: 5px 30px;
+	margin: 0px 5px;
+  	width: 100%;
+  	font-size: 1.2rem;
+}
+
+.dropdown > .btn-danger {
+	background-color: #e07f3e;
+}
+
+.dropdown > .btn-danger:hover {
+	background-color: #ff9954;
+}
+  	
+.dropdown .dropdown-item {
+  	cursor: pointer;
+}
+
+/* Styling the Results Table */
+
+table, td, th {
+	border: 1px solid;
+}
+
+table {
+	border-collapse: collapse;
+}
+
+th {
+	text-align: center;
+	vertical-align: middle;
+	font-weight: 700;
+	font-family: 'Montserrat', sans-serif;
+}
+
+td {
+	vertical-align: middle;
+	text-align: center;
+}
+
+#results_table button {
+	width: 100%;
+	font-family: 'Montserrat', sans-serif;
+
+	
+}
+
+/*.....................................*/
+/*.....................................*/
+
+/* Results Page Responsive Styling */
+
+@media (max-width: 552px) {
+	.results_content_and_button {
+		flex-direction: column;
+		align-items: center;
+	}
+}
+
+/*.....................................*/
+
+/* Footer Styling */
+
+.page_footer {
+	color: white;
+	font-family: 'Montserrat', sans-serif;
+
+}
+
+.footer_details {
+	padding-top: 1.25rem !important;
+	text-align: left;
+	background-color: #15261D;
+}
+
+.footer_details p {
+	margin-bottom: 0.5rem;
+}
+
+.footer_details > .mail_link {
+	color: white;
+	text-decoration: none;
+}
+
+.footer_details > .mail_link:hover {
+	color: #a0a0a0;
+}
+
+
+.company_name {
+	text-align: center;
+	font-size: 1.25rem;
+	background-color: #4D784D;
+}
+
+/*.....................................*/
